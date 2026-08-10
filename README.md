@@ -57,22 +57,3 @@ One button per line:
 (🛒)[Buy Now](https://shop.com)(green)
 (⚠️)[Warning](https://alert.com)(red)
 ```
-
-## Project layout
-
-```
-bot/
-  main.py          # entrypoint (polling + scheduler task)
-  config.py        # env settings
-  database.py      # MongoDB layer (users, channels, drafts, scheduled)
-  states.py        # FSM states
-  utils.py         # time/button parsing, helpers
-  keyboards.py     # inline keyboards
-  poster.py        # media+HTML caption+buttons sending
-  scheduler.py     # due-post publisher loop
-  handlers/
-    start.py       # menu, cancel, channels list, scheduled list
-    channels.py    # connect-channel flow (admin verification)
-    create_post.py # media -> caption -> buttons FSM
-    actions.py     # send now / schedule / channel select / confirm
-```
